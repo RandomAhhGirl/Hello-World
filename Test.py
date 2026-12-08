@@ -12,11 +12,6 @@ print("Hello\nMEOW\nPurrrr")
 a = 30
 b = 40
 print(a + b)
-
-#Hopefully a succesfull use of OOP
-class Meow_Purr:
-    print("TEST")
-#NEVERMIND
 #If else >:P
 if a == 20:
     print("Lmao")
