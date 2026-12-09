@@ -1,3 +1,4 @@
+#Normal fibonnaci sequence
 a, b = 0, 1
 while a < 1000000000:
     print(a, sep=",")
